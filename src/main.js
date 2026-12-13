@@ -11,7 +11,7 @@ document.querySelector('#app').innerHTML = `
 <main>
   <div class="card">
     <h1>Hi I'm Nora</h1>
-    <p>I am a web developer among other things.</p>
+    <p>I do web development, I am also a co-owner of T&F Electenoics</p>
   </div>
   <div class="card">
    <p>Here are projects I am working on.</p>
