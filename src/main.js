@@ -23,6 +23,7 @@ document.querySelector('#app').innerHTML = `
 <footer>
     <a class="links" href="https://github.com/SuperYoshi8154" target="_blank">GitHub</a>
     <a class="links" href="mailto:work.elitedeadshot@gmail.com">Email me</a>
+    <a class="links" href="https://www.tfelec.net/" target="_blank">T&F Electronics</a>
 </footer>
 `
 
